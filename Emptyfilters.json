@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Sepia",
+    "intensity": 0.8,
+    "colorOverlay": "#704214"
+  },
+  {
+    "name": "Monochrom",
+    "intensity": 1.0,
+    "colorOverlay": "#000000"
+  },
+  {
+    "name": "Cool Blue",
+    "intensity": 0.6,
+    "colorOverlay": "#3A8DFF"
+  }
+]
